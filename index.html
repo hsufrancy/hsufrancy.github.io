@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Francy Hsu — ML Engineer & Software Developer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a class="nav-logo" href="#hero">FH</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-content">
+      <p class="hero-greeting">Hi, I'm</p>
+      <h1 class="hero-name">Francy Hsu</h1>
+      <h2 class="hero-title">
+        <span id="typed-text"></span><span class="cursor">|</span>
+      </h2>
+      <p class="hero-summary">
+        MS in Computer Science (AI) from UChicago. I build end-to-end ML pipelines,
+        RAG systems, and real-time streaming infrastructure across AWS and GCP.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/hsufrancy" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/francy-hsu" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="mailto:hsufrancy2@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title"><span class="accent">01.</span> About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm a graduate student at <span class="highlight">The University of Chicago</span> pursuing
+            an MS in <span class="highlight">Computer Science</span> with a specialization in
+            <span class="highlight">Artificial Intelligence</span> (graduating Mar. 2026).
+          </p>
+          <p>
+            My background spans <span class="highlight">machine learning engineering</span>,
+            <span class="highlight">full-stack development</span>, and <span class="highlight">data science</span>.
+            I've built production-grade AI systems — from RAG pipelines and fine-tuned object detection
+            models to real-time streaming analytics — at a startup and at PwC.
+          </p>
+          <p>
+            Previously, I studied <span class="highlight">Quantitative Finance</span> with a minor in
+            <span class="highlight">Data Science</span> at
+            <span class="highlight">National Tsing Hua University</span>, which gives me a strong
+            foundation in both rigorous mathematics and applied software engineering.
+          </p>
+          <div class="skills-grid">
+            <div class="skill-group">
+              <h4>Languages & Frameworks</h4>
+              <div class="skill-tags">
+                <span>Python</span><span>R</span><span>SQL</span><span>C</span>
+                <span>FastAPI</span><span>Flask</span><span>Django</span>
+                <span>Streamlit</span><span>Nest.js</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h4>ML & AI</h4>
+              <div class="skill-tags">
+                <span>PyTorch</span><span>TensorFlow</span><span>scikit-learn</span>
+                <span>XGBoost</span><span>NumPy</span><span>pandas</span>
+                <span>LangChain</span><span>LangGraph</span><span>Hugging Face</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h4>Data & DevOps</h4>
+              <div class="skill-tags">
+                <span>AWS</span><span>GCP</span><span>Docker</span><span>Kubernetes</span>
+                <span>Jenkins</span><span>Spark</span><span>Kafka</span><span>Hadoop</span>
+                <span>HBase</span><span>MySQL</span><span>PostgreSQL</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-avatar">
+          <div class="avatar-box">
+            <img src="images/profile.jpg" alt="Francy Hsu" class="profile-photo" onerror="this.style.display='none'" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title"><span class="accent">02.</span> Experience</h2>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Machine Learning Engineer Intern</h3>
+                <p class="timeline-company">Vulcan Engineering Solutions · Laguna Niguel, CA</p>
+              </div>
+              <span class="timeline-date">Jun 2025 – Aug 2025</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Developed 3 AI products in Python for a civil engineering marketplace, integrated into Nest.js backend</li>
+              <li>Built RAG pipeline via LangChain, OpenAI embeddings, PostgreSQL (pgvector), and Llama-3 to process 10K+ pages for domain-specific Q&A, saving 200+ hours of manual research monthly</li>
+              <li>Fine-tuned YOLO from scratch for blueprint object detection, achieving 90% IoU, outperforming R-CNN baseline</li>
+              <li>Automated data entry via Azure OCR, achieving 98% time savings; labeled and augmented 500+ blueprints to 2K+ training samples</li>
+              <li>Implemented 5 RESTful APIs for CRUD operations and designed relational DB schemas (10+ tables in 2NF)</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Python</span><span>RAG</span><span>LangChain</span><span>OpenAI API</span>
+              <span>PostgreSQL · pgvector</span><span>YOLO</span><span>Object Detection</span>
+              <span>Azure OCR</span><span>REST APIs</span><span>Nest.js</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Data Scientist — Data Science Clinic</h3>
+                <p class="timeline-company">Groundwork Bridgeport · Chicago, IL</p>
+              </div>
+              <span class="timeline-date">Mar 2025 – Jun 2025</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Applied Meta's Canopy Height Model to 25+ NAIP imagery tiles via computer vision and GEE, extracting 60M+ geospatial points across 19 sq mi at 1-px resolution</li>
+              <li>Identified regional homogeneity via K-means clustering, discovering 5 clusters with similar canopy growth patterns</li>
+              <li>Analyzed global/local spatial autocorrelation using Moran's I and LISA, uncovering hot/cold spots</li>
+              <li>Conducted paired t-tests and EDA revealing tree canopy growth with distribution shifts over a 20-year period</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Python</span><span>Computer Vision</span><span>Google Earth Engine</span>
+              <span>K-means Clustering</span><span>Moran's I · LISA</span>
+              <span>GeoPandas</span><span>EDA</span><span>NumPy · pandas</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Data Science Intern</h3>
+                <p class="timeline-company">Worldie — Network for Good · Chicago, IL</p>
+              </div>
+              <span class="timeline-date">Oct 2024 – Feb 2025</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Scraped 500+ online harassment articles from 10+ media domains using BeautifulSoup for NLP research pipeline</li>
+              <li>Cleaned and preprocessed text via pandas, regex, and NLTK, removing advertisements and irrelevant content</li>
+              <li>Applied Coreference Resolution via NeuralCoref and AllenNLP in spaCy to standardize entity representation</li>
+              <li>Built GPT-4 powered bias detection model via OpenAI API, computing bias scores on victim-perpetrator relationships</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Python</span><span>NLP</span><span>BeautifulSoup</span><span>spaCy</span>
+              <span>NeuralCoref</span><span>AllenNLP</span><span>GPT-4</span><span>OpenAI API</span><span>pandas · NLTK</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Full-Stack Software Engineer Intern</h3>
+                <p class="timeline-company">PricewaterhouseCoopers · Taipei, TW</p>
+              </div>
+              <span class="timeline-date">Jul 2023 – Dec 2023</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Developed 5 Python Django risk assessment tools to audit cybersecurity compliance for 45+ companies</li>
+              <li>Automated data analysis of 10K+ system configs against security benchmarks, reducing manual workload by 89%</li>
+              <li>Migrated frontend from Bootstrap to Appkit UI using HTML, CSS, and JavaScript, improving UI consistency</li>
+              <li>Built ETL pipelines to manage 10K+ records in MySQL; resolved 20+ bugs across CI/CD pipelines</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Python</span><span>Django</span><span>ETL Pipelines</span>
+              <span>MySQL</span><span>HTML · CSS · JS</span><span>Docker</span>
+              <span>GCP</span><span>Jenkins</span><span>CI/CD</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Business Analyst Intern</h3>
+                <p class="timeline-company">Shopee · Taipei, TW</p>
+              </div>
+              <span class="timeline-date">Oct 2021 – Jan 2022</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Analyzed 10K+ financial and operational risk datasets using root cause analysis and Pareto charts to address a 573% increase in goods damage claims</li>
+              <li>Designed and launched a seller logistics insurance program, optimizing plans through financial modeling and EBIT calculations</li>
+              <li>Built a data-forecasting P&amp;L model to validate $1.5M+ in projected profit from the insurance product</li>
+            </ul>
+            <div class="timeline-tags">
+              <span>Data Analysis</span><span>Financial Modeling</span><span>Root Cause Analysis</span>
+              <span>Pareto Analysis</span><span>P&amp;L Modeling</span><span>Excel</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title"><span class="accent">03.</span> Projects</h2>
+      <div class="projects-grid">
+
+        <div class="project-card reveal">
+          <div class="project-top">
+            <div class="project-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/hsufrancy/mlb-analytics" target="_blank" rel="noopener" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+              <a href="https://www.youtube.com/watch?v=CgzVTa4DZRo" target="_blank" rel="noopener" aria-label="Demo video">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">MLB Real-Time Analytics Dashboard</h3>
+          <p class="project-desc">
+            Lambda architecture on Hadoop to process 1.4M+ baseball records. Built Spark ETL pipelines for team
+            performance metrics and an XGBoost real-time win-probability model (90% accuracy) via Spark Streaming,
+            Kafka, and HBase. Deployed as a Flask dashboard on AWS EC2.
+          </p>
+          <div class="project-tags">
+            <span>Hadoop</span><span>Spark</span><span>Kafka</span><span>HBase</span>
+            <span>XGBoost</span><span>Flask</span><span>AWS EC2</span>
+          </div>
+          <div class="project-date">Nov 2025 – Dec 2025</div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-top">
+            <div class="project-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/hsufrancy/uchicagompcs-course-recommender" target="_blank" rel="noopener" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+              <a href="https://drive.google.com/file/d/1Z4h_SYRyn4K7OF6r8RKA9ASAbQq-yNpf/view" target="_blank" rel="noopener" aria-label="Demo video">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">UChicago CS Course Recommendation System</h3>
+          <p class="project-desc">
+            Vector search system built on Streamlit by scraping 100+ UChicago CS courses via BeautifulSoup and pandas.
+            Benchmarked Word2Vec, GloVe, and BERT embeddings, improving recommendation relevance by 30% over TF-IDF baseline.
+          </p>
+          <div class="project-tags">
+            <span>Python</span><span>Streamlit</span><span>BERT</span><span>Word2Vec</span>
+            <span>GloVe</span><span>BeautifulSoup</span><span>NLP</span>
+          </div>
+          <div class="project-date">Jul 2025 – Aug 2025</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title"><span class="accent">04.</span> Education</h2>
+      <div class="edu-grid">
+
+        <div class="edu-card reveal">
+          <div class="edu-logo">UChicago</div>
+          <div class="edu-info">
+            <h3>The University of Chicago</h3>
+            <p class="edu-degree">M.S. in Computer Science — Specialization in Artificial Intelligence</p>
+            <p class="edu-meta">Chicago, IL · Expected Mar. 2026 · GPA: 3.67 / 4.0</p>
+          </div>
+        </div>
+
+        <div class="edu-card reveal">
+          <div class="edu-logo">NTHU</div>
+          <div class="edu-info">
+            <h3>National Tsing Hua University</h3>
+            <p class="edu-degree">B.S. in Quantitative Finance — Minor in Data Science</p>
+            <p class="edu-meta">Hsinchu, TW · Jun. 2024 · GPA: 3.91 / 4.0</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="container contact-container">
+      <h2 class="section-title"><span class="accent">05.</span> Get In Touch</h2>
+      <p class="contact-blurb">
+        I'm actively seeking <strong>full-time roles</strong> in machine learning engineering and software development,
+        available from March 2026. If you have an exciting opportunity or just want to connect, my inbox is always open.
+      </p>
+      <a href="mailto:hsufrancy2@gmail.com" class="btn btn-primary btn-large">Say Hello</a>
+      <div class="contact-links">
+        <a href="https://github.com/hsufrancy" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/francy-hsu" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          LinkedIn
+        </a>
+        <a href="mailto:hsufrancy2@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
+          Email
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Designed & Built by <span class="accent">Francy Hsu</span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
